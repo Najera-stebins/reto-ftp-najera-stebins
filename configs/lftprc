@@ -1,0 +1,5 @@
+# ~/.lftprc del cliente cliente-ftp
+# El certificado es autofirmado, no se verifica la cadena
+set ssl:verify-certificate no
+# Obliga a usar AUTH TLS en el canal de control y PROT P en datos
+set ftp:ssl-force true
