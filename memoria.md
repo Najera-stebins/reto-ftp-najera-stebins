@@ -80,7 +80,14 @@ Nota: al exigir SSL en todo el sitio, el anónimo también tiene que entrar cifr
 
 En el servidor: `Get-Service ftpsvc`, `Get-WebSite ftp1` y el registro `C:\inetpub\logs\LogFiles\FTPSVC2\`.
 
-## 6. Bitácora de incidencias
+## 6. Control de versiones
+
+El trabajo está en GitHub, en https://github.com/Najera-stebins/reto-ftp-najera-stebins, con un commit por sesión. La Figura 5 se hizo en cliente-ftp clonando el repositorio remoto y ejecutando `git log --oneline`.
+
+![Figura 5](figuras/figura5_gitlog.png)
+*Figura 5. Historial de commits por sesión, clonado desde GitHub en cliente-ftp.*
+
+## 7. Bitácora de incidencias
 
 **Incidencia 1. Usuario sin carpeta de inicio**
 - **Síntoma:** `530 User cannot log in, home directory inaccessible.` al entrar con un usuario aislado.
